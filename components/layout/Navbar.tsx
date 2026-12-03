@@ -45,7 +45,7 @@ const Navbar = () => {
             </div>
             <div className="brand-info">
               <div className="brand-name">Muskan Popli</div>
-              <div className="brand-title">Full Stack Developer</div>
+              <div className="brand-title">Software Engineer</div>
             </div>
           </div>
         </a>

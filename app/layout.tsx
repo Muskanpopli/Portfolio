@@ -4,10 +4,10 @@ import "bootstrap/dist/css/bootstrap.min.css"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Muskan Popli - Full Stack Developer & AI Enthusiast",
+  title: "Muskan Popli — Software Engineer",
   description:
-    "Computer Science Engineering student specializing in full-stack development, AI technologies, and innovative web solutions.",
-  keywords: "Full Stack Developer, AI, React, Node.js, Web Development, Computer Science",
+    "Muskan Popli is a software engineer building full-stack healthcare products, patient workflows, real-time communication, billing, and AI-assisted tools.",
+  keywords: "Software Engineer, Full Stack Developer, React, TypeScript, Healthcare Software, Node.js",
   authors: [{ name: "Muskan Popli" }],
   generator: 'v0.dev'
 }

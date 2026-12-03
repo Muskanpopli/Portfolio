@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-content">
-          <p className="footer-text">© 2025 Muskan Popli. Crafted with ❤️</p>
+          <p className="footer-text">© {new Date().getFullYear()} Muskan Popli · Built with care.</p>
           <div className="footer-links">
             {SOCIAL_LINKS.map((link) => (
               <a key={link.name} href={link.url} className="footer-link">

@@ -9,9 +9,10 @@ export default function ContactSection() {
         <div className="row">
           <div className="col-lg-8 mx-auto text-center">
             <div className="contact-content">
-              <h2 className="contact-title">Let's Build Something Amazing</h2>
+              <p className="eyebrow">HAVE A GOOD PROBLEM?</p>
+              <h2 className="contact-title">Let’s make it work.</h2>
               <p className="contact-subtitle">
-                Ready to turn ideas into reality? Let's connect and create something extraordinary together.
+                I’m always happy to talk about thoughtful software, good teams, and opportunities to build useful products.
               </p>
 
               <div className="contact-methods row g-4 mb-5">
