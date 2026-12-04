@@ -100,7 +100,7 @@ const Navbar = () => {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/16_KzuFO8IKrvvIPZJ_JsI4hiXH5x1GeI/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/16_KzuFO8IKrvvIPZJ_JsI4hiXH5x1GeI/view?usp=sharing"
               className="btn btn-outline-primary resume-button"
               target="_blank"
               rel="noopener noreferrer"
